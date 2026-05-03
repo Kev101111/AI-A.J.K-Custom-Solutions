@@ -1,0 +1,104 @@
+import { Card, CardContent } from "@/components/ui/card";
+import { Button } from "@/components/ui/button";
+
+export default function Home() {
+  return (
+    <div className="min-h-screen bg-[#f7f2e8] text-gray-900">
+
+      {/* HERO */}
+      <section className="bg-[#074984] text-white p-12 text-center">
+        <h1 className="text-5xl font-bold mb-4">AI CUSTOM SOLUTIONS</h1>
+        <p className="text-xl mb-6">Automatiza hoy. Crece mañana.</p>
+        <Button className="bg-[#f7f2e8] text-[#074984]">Contáctanos</Button>
+      </section>
+
+      {/* QUIÉNES SOMOS */}
+      <section className="p-10 max-w-5xl mx-auto text-center">
+        <h2 className="text-3xl font-bold mb-4">¿Quiénes somos?</h2>
+        <p className="mb-4">
+          AI Custom Solutions es una solución de inteligencia artificial diseñada para pymes, emprendedores y empresas que desean automatizar tareas, ahorrar tiempo y mejorar sus resultados sin necesidad de conocimientos técnicos.
+        </p>
+        <p>
+          Nuestra herramienta se adapta a cada empresa, permitiendo optimizar procesos, analizar datos y mejorar la relación con los clientes de forma simple y eficiente.
+        </p>
+      </section>
+
+      {/* SERVICIOS */}
+      <section className="p-10 grid md:grid-cols-3 gap-6">
+        <Card>
+          <CardContent>
+            <h2 className="font-bold text-xl">Asistente IA</h2>
+            <p>Automatiza la atención al cliente y respuestas.</p>
+          </CardContent>
+        </Card>
+        <Card>
+          <CardContent>
+            <h2 className="font-bold text-xl">Análisis de clientes</h2>
+            <p>Datos y recomendaciones para mejorar ventas.</p>
+          </CardContent>
+        </Card>
+        <Card>
+          <CardContent>
+            <h2 className="font-bold text-xl">Marketing IA</h2>
+            <p>Campañas optimizadas automáticamente.</p>
+          </CardContent>
+        </Card>
+      </section>
+
+      {/* BENEFICIOS */}
+      <section className="p-10 bg-[#e6dfd2] text-center">
+        <h2 className="text-3xl font-bold mb-6">¿Por qué elegirnos?</h2>
+        <div className="grid md:grid-cols-2 gap-4">
+          <p>✔ Fácil de usar</p>
+          <p>✔ Sin conocimientos técnicos</p>
+          <p>✔ Personalizable</p>
+          <p>✔ Ahorra tiempo y costes</p>
+          <p>✔ Mejora la productividad</p>
+        </div>
+      </section>
+
+      {/* PLANES */}
+      <section className="p-10 bg-[#f7f2e8] text-center">
+        <h2 className="text-3xl font-bold mb-6">Planes y precios</h2>
+        <div className="grid md:grid-cols-3 gap-6">
+          <Card>
+            <CardContent>
+              <h3 className="font-bold">Plan Emprendedor</h3>
+              <p className="text-2xl">29 €/mes</p>
+            </CardContent>
+          </Card>
+          <Card className="border-2 border-[#074984]">
+            <CardContent>
+              <h3 className="font-bold">Plan Profesional</h3>
+              <p className="text-2xl">49 €/mes</p>
+            </CardContent>
+          </Card>
+          <Card>
+            <CardContent>
+              <h3 className="font-bold">Plan Empresa</h3>
+              <p className="text-2xl">79 €/mes</p>
+            </CardContent>
+          </Card>
+        </div>
+      </section>
+
+      {/* PROMOCIÓN */}
+      <section className="p-10 bg-[#074984] text-white text-center">
+        <h2 className="text-3xl font-bold mb-4">PROMOCIÓN FLASH</h2>
+        <p className="text-xl mb-2">2x1 en inteligencia artificial</p>
+        <p>Contrata el Plan Profesional y obtén el segundo mes GRATIS</p>
+        <p className="mt-2">Código: CRECE2X1</p>
+      </section>
+
+      {/* CONTACTO */}
+      <section className="p-10 text-center">
+        <h2 className="text-2xl font-bold">Contáctanos</h2>
+        <p>Mahón, Islas Baleares</p>
+        <p>📧 A.J.K@iescapdellevant.org</p>
+        <p>📞 600 14 56 32</p>
+        <p>🌐 www.AIcustomsolutions.com</p>
+      </section>
+
+    </div>
+  );
+}
